@@ -1,0 +1,32 @@
+{
+  "doctype": "DocType",
+  "name": "Complaint Action Log",
+  "module": "CMS",
+  "custom": 0,
+  "istable": 1,
+  "editable_grid": 1,
+   "fields": [
+    {
+      "fieldname": "action_date",
+      "label": "Action Date",
+      "fieldtype": "Datetime",
+      "default": "Now"
+    },
+    {
+      "fieldname": "action_taken",
+      "label": "Action Taken",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "action_by",
+      "label": "Action By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "next_step",
+      "label": "Next Step",
+      "fieldtype": "Small Text"
+    }
+  ]
+}

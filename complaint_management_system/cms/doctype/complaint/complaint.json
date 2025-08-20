@@ -1,0 +1,179 @@
+{
+ "actions": [],
+ "autoname": "format:CM-.####",
+ "creation": "2025-08-19 12:09:52.553753",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "complaint_id",
+  "complaint_date",
+  "employee",
+  "status",
+  "resolution_date",
+  "complaint_title",
+  "attachment",
+  "complaint_details",
+  "column_break_zvju",
+  "complaint_type",
+  "priority",
+  "employee_name",
+  "department",
+  "room_number",
+  "assigned_to",
+  "floor",
+  "section_break_hybe",
+  "action_log",
+  "section_break_udly",
+  "resolution_notes",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "complaint_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Complaint ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "complaint_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Complaint Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "complaint_type",
+   "fieldtype": "Select",
+   "label": "Complaint Type",
+   "options": "Product Issue\nService Issue\nBilling & Payments\nTechnical Issue\nGeneral Inquiry\nERPNext Issue\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "Medium",
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": "Low\nMedium\nHigh\nCritical"
+  },
+  {
+   "default": "Today",
+   "fieldname": "complaint_date",
+   "fieldtype": "Date",
+   "label": "Complaint Date"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.department",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department",
+   "read_only": 1
+  },
+  {
+   "fieldname": "room_number",
+   "fieldtype": "Data",
+   "label": "Room Number"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Select",
+   "label": "Floor",
+   "options": "Ground Floor\n1st Floor\n2nd Floor\n3rd Floor\nOther"
+  },
+  {
+   "fieldname": "complaint_details",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Complaint Details",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nOpen\nIn Review\nUnder Investigation\nResolved\nClosed"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "User"
+  },
+  {
+   "fieldname": "resolution_notes",
+   "fieldtype": "Text Editor",
+   "label": "Resolution Notes"
+  },
+  {
+   "fieldname": "resolution_date",
+   "fieldtype": "Date",
+   "label": "Resolution Date"
+  },
+  {
+   "fieldname": "action_log",
+   "fieldtype": "Table",
+   "label": "Complaint Action Log",
+   "options": "Complaint Action Log"
+  },
+  {
+   "fieldname": "column_break_zvju",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_hybe",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "section_break_udly",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Complaint",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-20 09:53:40.471408",
+ "modified_by": "Administrator",
+ "module": "CMS",
+ "name": "Complaint",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
